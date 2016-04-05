@@ -14,13 +14,11 @@
 
 ## Priority: *Medium*
 
-* Meals support: meals should be scheduled and created in advance
+* Meals support: meals should be scheduled and created in advance: #25
 * Kitchen count process implementation:
  * Generate kitchen count document
  * Generate daily labels 
 * Bootstrap 3.0 support
-
-
 
 
 ## Priority: *Low*
