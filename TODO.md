@@ -8,6 +8,7 @@
  * Client
  * Order
 
+* Simple cascading templates implementation
 * Configuring multilingual support: internationalizatio and localization. French and english must be supported
 * Multi-step client creation / edition form implementation
 
@@ -17,6 +18,9 @@
 * Kitchen count process implementation:
  * Generate kitchen count document
  * Generate daily labels 
+* Bootstrap 3.0 support
+
+
 
 
 ## Priority: *Low*
