@@ -14,7 +14,7 @@
 
 ## Priority: *Medium*
 
-* Meals support: meals should be scheduled and created in advance: #25
+* Meals support: meals should be scheduled and created in advance: https://github.com/savoirfairelinux/santropol-feast/issues/25
 * Kitchen count process implementation:
  * Generate kitchen count document
  * Generate daily labels 
