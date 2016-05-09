@@ -19,8 +19,11 @@
  * Generate kitchen count document
  * Generate daily labels 
 * Data migration
+* Billing system
+* Branding
 
 ## Priority: *Low*
 
-* Billing system
 * Route optimization
+* Complete menu support
+* Mobile integration
