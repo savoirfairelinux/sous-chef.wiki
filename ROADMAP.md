@@ -18,10 +18,9 @@
 * Kitchen count process implementation:
  * Generate kitchen count document
  * Generate daily labels 
-* Bootstrap 3.0 support
-
+* Data migration
 
 ## Priority: *Low*
 
-* Route optimization
 * Billing system
+* Route optimization
