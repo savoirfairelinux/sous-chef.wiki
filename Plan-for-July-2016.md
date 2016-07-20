@@ -2,6 +2,8 @@
   - [ ] Show client meal default for the week on client view
   - [ ] enter qty, size for 7 days of a week, for main dish and side
     dishes
+  - [ ] Tasks
+    - [X] **Feature/save default meal PR #211 (@maximest-pierre merged July 12)**
 - [ ] CM Step 1a = Issue 224 : Get all orders for a given day
   - [ ] Contents
     - See issue 224 picture 1
@@ -21,6 +23,8 @@
     - See Issue 224 pictures 2, and 3
     - To create order(s), use meal defaults previously created (see
       issue 244)
+  - [ ] Tasks
+    - [X] **Methods to create orders for a given date PR #249 (@lamontfr merged July 14th)**
 - [ ] CM Step 1b = Issue 239 : Add an order creation form (Create
   order / Order detail)
   - [ ] Contents
@@ -44,3 +48,5 @@
     - See Issue 241 initial comment and picture 1
   - [ ] Rules
 - [ ] CM Step 3 = Issue 4 : Generate kitchen count display and print
+  - [ ] Tasks
+    - [ ] **Refactor view, improve template layout (@lamontfr in progress)**
