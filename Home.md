@@ -1,1 +1,1 @@
-Welcome to the santropol-feast wiki!
+Welcome to Sous-chef wiki!
