@@ -1,12 +1,12 @@
 EN COURS DE RÉDACTION
 
-# # # Introduction
+# Introduction
 
 Sous-chef est une plateforme de gestion de distribution de popote roulante c'est-à-dire de service de cuisine et de livraison de repas. La plateforme Sous-chef simplifie la gestion des bénéficiaires (base de données client et facturation), aide à générer des repas selon les préférences (gestion des menus) et la livraison (gestion des routes). 
 
-# # # # Fonctionnalités
+# Fonctionnalités
 
-## ## Base de données client
+## Base de données client
 Pour y accéder cliquer sur « Clients » dans la barre de menu à gauche. Une fois dans la page Clients vous pouvez visualiser en mode tuile (par défaut) ou en mode liste en cliquant sur les icônes en haut à droite de l’écran.
 * * * Formulaire de création
 Suivre les étapes proposées. La liste des sections pouvant être rempli est la suivante : (A COMPLÉTER)
@@ -18,7 +18,7 @@ Cliquer sur un client existant. Cliquer sur « Editer », modifier les champs 
 * * *  Statut
 Pour mettre à jour le statut d’un client, cliquer sur le bouton en haut à droite. Une boite de dialogue apparaîtra ensuite afin de pouvoir programmer le changement de statut si besoin. Tout changement de statut, passé ou à venir sera visible dans la section Statut de la fiche client.
 
-## ## Commandes
+## Commandes
 Accéder en cliquant sur le menu à gauche.
 * * * Formulaire de création
  
@@ -31,13 +31,13 @@ Pour la supprimer sur l’icône représentant une poubelle. Attention! Il n’e
 Cliquer sur l’icône pour voir la commande, et changer le statut en cliquant sur le bouton en haut à droite. Il n’est pas possible de changer le statut depuis l’interface d’édition de la commande.
 ***Autre...
 
-## ## Notes
+## Notes
 
 * * * Créer une note
 
 * * * Mettre à jour une note
 
-## ## Inventaire des repas (Kitchen count)
+## Inventaire des repas (Kitchen count)
 L’inventaire des repas permet de préparer tous les éléments nécessaires à la réalisation des commandes.
 * * * Revoir les commandes
 
@@ -46,7 +46,7 @@ L’inventaire des repas permet de préparer tous les éléments nécessaires à
 * * *Imprimer l’inventaire des repas
 * * *Organiser les itinéraires
 
-## ## Facturation
+## Facturation
 * * *Créer une facturation
 Cliquer sur le bouton + situé en haut et à droite de l’écran.
 Sélectionner un mois, prévisualiser et générer la facturation
@@ -67,12 +67,12 @@ L’interface est particulière utile pour modifier :
 -les priorités des notes
 -les catégories des notes
 
-## ## Permissions
+### Permissions
 
 Staff : lecture pour tout
 Admin : modification pour tout
 
-# # Traduction
+## Traduction
 
 Sous-chef utilise le service transifex pour gérer les traductions de l’anglais vers les langues de traductions souhaitées.
 
@@ -91,7 +91,7 @@ En cas de proposition à traduire non pertinente (mots tronqués ou symboles obs
 
 Pour mettre à jour les fichiers PO entre Transifex et Sous-chef, contacter votre administrateur système.
 
-# # Foire aux questions
+## Foire aux questions
 
 Comment changer la langue utilisateur?
 La langue utilisateur correspond à la langue indiqué par votre navigateur internet.
