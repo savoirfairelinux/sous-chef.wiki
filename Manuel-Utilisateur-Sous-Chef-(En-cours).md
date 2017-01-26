@@ -2,7 +2,7 @@ EN COURS DE RÉDACTION
 
 # Introduction
 
-Sous-chef est une plateforme de gestion de distribution de popote roulante c'est-à-dire de service de cuisine et de livraison de repas. La plateforme Sous-chef simplifie la gestion des bénéficiaires (base de données client et facturation), aide à générer des repas selon les préférences (gestion des menus) et la livraison (gestion des routes). 
+Sous-chef est une plateforme de gestion de distribution de popote roulante c'est-à-dire de service de cuisine et de livraison de repas. La plateforme Sous-chef simplifie la gestion des bénéficiaires (base de données client, notes clients), aide à générer des commandes et repas selon les préférences (Inventaire des repas), la livraison (gestion des routes) et la facturation. 
 
 # Fonctionnalités
 
