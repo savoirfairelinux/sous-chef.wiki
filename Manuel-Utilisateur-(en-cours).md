@@ -103,15 +103,4 @@ Pour mettre à jour les fichiers PO entre Transifex et Sous-chef, contacter votr
 
 ## Foire aux questions
 
-* **Comment changer la langue utilisateur?**
-La langue utilisateur correspond à la langue indiqué par votre navigateur internet.
-
-* **Question2**
-Réponse:
-
-* **Question3**
-Réponse:
-
-* **Question4**
-Réponse:
-
+Voir [FAQ](https://github.com/savoirfairelinux/sous-chef/wiki/FAQ#frequently-asked-questions)
